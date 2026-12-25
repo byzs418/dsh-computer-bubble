@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Computer progress bubble",
+    "description": "Shows a separate always-on-top progress bubble on Windows, so it stays visible while DSH is minimized or you are looking at other pages. The short Chinese bubble covers the current step, next step, allow-once permissions, and a discussion box for sending mid-task suggestions that the running assistant replies to. Per-round token usage, recent usage records, the signed-in DSH account balance, and low-balance reminders stay collapsed to a single summary line unless expanded. Drag, reset, and collapse are supported; when the native window is unavailable, it falls back to a floating layer inside DSH. The native window also has an optional companion slot: add your own transparent character artwork under assets and she will peek over the bubble; you can hide or show her at any time. No character artwork is bundled in this repository."
+  }
+}

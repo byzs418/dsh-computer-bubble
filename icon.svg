@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M10 5.8h16a4.2 4.2 0 0 1 4.2 4.2v9.8a4.2 4.2 0 0 1-4.2 4.2h-9.1l-5.4 5.1v-5.1H10A4.2 4.2 0 0 1 5.8 19.8V10A4.2 4.2 0 0 1 10 5.8Z" fill="url(#bubble)"/>
+  <circle cx="12.4" cy="15" r="1.85" fill="#fff"/>
+  <circle cx="18" cy="15" r="1.85" fill="#fff"/>
+  <circle cx="23.6" cy="15" r="1.85" fill="#fff"/>
+  <path d="M26.6 27.9a4.1 4.1 0 1 1 2.7-7.2" stroke="#77DBF4" stroke-width="2.1" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bubble" x1="8" y1="7" x2="29" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FC8FE"/>
+      <stop offset="1" stop-color="#5269E1"/>
+    </linearGradient>
+  </defs>
+</svg>

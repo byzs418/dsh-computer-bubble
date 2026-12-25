@@ -1,0 +1,14 @@
+# Local-only files
+.tmp/
+node_modules/
+*.log
+*.pid
+
+# Optional user-supplied companion artwork: keep personal art local.
+assets/*.png
+assets/*.webp
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
